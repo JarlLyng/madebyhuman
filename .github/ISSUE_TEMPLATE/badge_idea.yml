@@ -1,0 +1,41 @@
+name: Badge idea
+description: Suggest a new badge, or a change to an existing one.
+title: '[Badge] '
+labels: ['enhancement', 'content']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Each badge describes one honest way of working with or without AI, so the clearer the situation it's for, the easier it is to judge. The site is English only for now, so translations aren't taken on (see #126).
+
+  - type: input
+    id: name
+    attributes:
+      label: What should the badge say?
+      description: The exact wording, e.g. "Made by Human".
+    validations:
+      required: true
+
+  - type: textarea
+    id: meaning
+    attributes:
+      label: What does it say about how the work was made?
+      description: When would someone choose this badge over the four that exist?
+    validations:
+      required: true
+
+  - type: textarea
+    id: design
+    attributes:
+      label: Design notes (optional)
+      description: Ideas for the look. Sketches are welcome; drag images here.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submit checks
+      options:
+        - label: I looked at the existing badges on madebyhuman.iamjarl.com/badges and this one is different
+          required: true
+        - label: I searched existing issues and didn't find a duplicate
+          required: true
