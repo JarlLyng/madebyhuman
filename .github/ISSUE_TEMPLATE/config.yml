@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and general discussion
+    url: https://github.com/JarlLyng/madebyhuman/discussions
+    about: For questions, or anything that isn't a bug, a feature or a badge idea.
+  - name: Security vulnerability
+    url: https://github.com/JarlLyng/madebyhuman/security/policy
+    about: Please report security issues privately, not as a public issue.

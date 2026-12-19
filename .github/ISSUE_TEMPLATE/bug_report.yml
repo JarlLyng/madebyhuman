@@ -1,0 +1,80 @@
+name: Bug report
+description: Something on the Made by Human site, or a badge, is broken or behaves unexpectedly.
+title: '[Bug] '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. The more concrete the details, the faster it can be fixed.
+        For security vulnerabilities, **do not file a public issue**. See [SECURITY.md](https://github.com/JarlLyng/madebyhuman/blob/main/SECURITY.md) for the private reporting channel.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: A one-line description of what's wrong.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did this happen?
+      options:
+        - The site (madebyhuman.iamjarl.com)
+        - A badge embedded somewhere else (README, website)
+        - The badge SVG files themselves
+        - Other / unsure
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Page or URL
+      description: The page on the site, or where the badge is embedded.
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      description: e.g. Safari 26 on iPhone, Chrome on Windows.
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact steps needed to see the bug. A numbered list is ideal.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots (optional)
+      description: Drag and drop images here. A crop of the problem helps a lot for visual bugs.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submit checks
+      options:
+        - label: I searched existing issues and didn't find a duplicate
+          required: true
+        - label: This is a public bug report (security issues go to SECURITY.md)
+          required: true
