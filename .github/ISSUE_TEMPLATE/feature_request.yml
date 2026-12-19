@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an improvement to the Made by Human site or how the badges are offered.
+title: '[Feature] '
+labels: ['enhancement']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Made by Human is deliberately small: free badges and the stance behind them. The clearer the problem you're trying to solve, the easier it is to evaluate. "Not right now" is a normal answer, not a judgement of the idea. For a new badge, use the badge idea form instead.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation or pain point. Skip mentioning a solution here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your proposed solution (optional)
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered (optional)
+      description: Other approaches, including "do nothing" or current workarounds.
+
+  - type: checkboxes
+    id: alignment
+    attributes:
+      label: Alignment checks
+      description: These keep requests inside what Made by Human is.
+      options:
+        - label: This does not need accounts, sign-up or a backend
+          required: true
+        - label: This does not add a paid tier, ads or tracking of who uses a badge
+          required: true
+        - label: I searched existing issues and didn't find a duplicate
+          required: true
